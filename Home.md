@@ -2,6 +2,8 @@ Welcome to the Untitled-Grocery-Game wiki!
 
 In this game you are a wizard (More Characters Later) with your trusty staff that carries many spells (One spell right now). And must destroy the robots who have taken over your local supermarket. 
 ![image](https://github.com/CadenMcAllister/Untitled-Grocery-Game/assets/126972887/6c82668b-a57c-4e4c-abc0-15983a118d2a)
+![image](https://github.com/CadenMcAllister/Untitled-Grocery-Game/assets/126972887/34aef688-2df1-40ad-9aa0-4fd8b941d87e)
+
 
 - **Unique Setting:** A weird and unique setting, a supermarket!
 - **Fast-Paced Action:** Intense Gameplay keeps you coming back.
