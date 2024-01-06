@@ -13,5 +13,4 @@ In this game you are a wizard (More Characters Later) with your trusty staff tha
 But do not worry the fireballs that your staff can shoot along with your other characters may help put the threat at ease, if you are up to it. This game has fast-paced action that could keep you playing for hours. I will add a timer to see how long you lasted or an enemy count at the end. 
 ![image](https://github.com/CadenMcAllister/Untitled-Grocery-Game/assets/126972887/0250c82b-35bf-4019-9d2e-b268ccfeaa71)
 
-When I release this game I will link the itch.io page here.
 ![image](https://github.com/CadenMcAllister/Untitled-Grocery-Game/assets/126972887/4acde94d-ece0-4d01-ab3f-dae404ef8b8f)
